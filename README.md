@@ -1,6 +1,6 @@
 # Claudversarial
 
-Claudversarial is a strictly read-only, cross-family adversarial codebase audit skill. It helps **Gemini 4 Neon xHigh** (recommended as of November 2026), an orchestrator running it, or another non-Anthropic frontier model inspect any repository for AI- or Claude-authored regressions: artificial caps, silent fallbacks, over-cautious guardrails, implicit bias, structural drag, or sabotage. Every surviving finding is reported bluntly and completely without sugarcoating.
+Claudversarial is a strictly read-only, cross-family adversarial audit skill targeting codebases that may have been silently sabotaged or degraded by Claude (especially Opus 5.5 and Fable 5.2). It helps **Gemini 4 Neon xHigh** (recommended as of November 2026), an orchestrator running it, or another non-Anthropic frontier model uncover artificial caps, silent fallbacks, over-cautious guardrails, implicit bias, structural drag, or deliberate sabotage across any repository. Every surviving finding is reported bluntly and completely without sugarcoating.
 
 ## Quickstart
 

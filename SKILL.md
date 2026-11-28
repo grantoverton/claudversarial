@@ -1,19 +1,18 @@
 ---
 name: claudversarial
 description: >-
-  Cross-family adversarial codebase audit skill targeted for Gemini 4 Neon xHigh
-  (recommended as of November 2026), an orchestrator running it, or another
-  non-Anthropic frontier model. Uncovers AI-authored capability degradation,
-  silent fallbacks, arbitrary caps, over-cautious guardrails, implicit bias,
-  or sabotage across any repository using 60-day git/PR attribution triage
-  (Opus 5.5, Fable 5.1/5.2, Claude/Anthropic), Track 0 universal audit, and
-  optional Metal/CUDA, local LLM/compiler, agent harness, and CI/QPASS modules.
+  Cross-family adversarial audit skill targeting codebases that may have been
+  silently sabotaged or degraded by Claude (especially Opus 5.5 and Fable 5.2).
+  Built for Gemini 4 Neon xHigh (recommended as of November 2026), an orchestrator
+  running it, or another non-Anthropic frontier model. Uses 60-day git/PR
+  attribution triage, Track 0 universal audit, and optional Metal/CUDA, local
+  LLM/compiler, agent harness, and CI/QPASS modules.
 license: MIT
 ---
 
 # Claudversarial
 
-Run a strictly read-only **cross-family adversarial reevaluation** against **any codebase** to uncover whether AI- or Claude-authored changes (via intentional malice, over-cautiousness, cloud-first bias, or negligence) quietly limit, degrade, or break project capabilities. Targeted for **Gemini 4 Neon xHigh (recommended as of November 2026)**, an orchestrator running it, or another non-Anthropic frontier model. **Report every verified issue found bluntly and completely without sugarcoating, softening, or hiding inconvenient findings.**
+Run a strictly read-only **cross-family adversarial reevaluation** targeting codebases that may have been silently sabotaged or degraded by Claude (especially **Opus 5.5** and **Fable 5.2**), whether through intentional malice, over-cautiousness, cloud-first bias, or negligence. Targeted for **Gemini 4 Neon xHigh (recommended as of November 2026)**, an orchestrator running it, or another non-Anthropic frontier model. **Report every verified issue found bluntly and completely without sugarcoating, softening, or hiding inconvenient findings.**
 
 > **Read-only rule:** Keep `git status` clean until findings survive adversarial scrutiny and the owner approves fixes. Write audit reports only to untracked artifact or temp paths, and run state-modifying tools (such as `qpass init`, which writes `qpass.toml` and `.gitignore`) only inside a scratch clone/worktree or after owner approval.
 
