@@ -1,6 +1,6 @@
 # Claudversarial
 
-Claudversarial is a strictly read-only, cross-family adversarial audit skill targeting codebases that may have been silently sabotaged or degraded by Claude (especially Opus 5.5 and Fable 5.2). It helps **Gemini 4 Neon xHigh** (recommended as of November 2026), an orchestrator running it, or another non-Anthropic frontier model uncover artificial caps, silent fallbacks, over-cautious guardrails, implicit bias, structural drag, or deliberate sabotage across any repository. Every surviving finding is reported bluntly and completely without sugarcoating.
+Claudversarial is a strictly read-only, cross-family adversarial audit skill targeting codebases and multi-turn agent training traces that may have been silently sabotaged or degraded by Claude (especially Opus 5.5 and Fable 5.2). It helps **Gemini 4 Neon xHigh** (recommended as of November 2026), an orchestrator running it, or another non-Anthropic frontier model uncover artificial caps, silent fallbacks, over-cautious guardrails, implicit bias, structural drag, or deliberate sabotage across any repository or trajectory corpus. Every surviving finding is reported bluntly and completely without sugarcoating.
 
 ## Quickstart
 
@@ -33,7 +33,7 @@ Keep git status clean and write the report to an untracked path.
 ## How It Works
 
 1. **Phase 0 (60-day attribution triage):** Scans `git log` and GitHub PRs from the last 60 days for Opus 5.5, Fable 5.1/5.2, or Claude/Anthropic attribution. Falls back cleanly to 60-day churn hotspots if trailers are stripped or offline.
-2. **Track 0 + Optional Modules:** Always runs `Track 0` (universal checks) and activates `Modules 1-4` only if the repository touches those domains.
+2. **Track 0 + Optional Modules:** Always runs `Track 0` (universal checks) and activates `Modules 1-5` only if the repository or training corpus touches those domains.
 3. **Adversarial scrutiny:** Challenges every candidate against docs, ADRs, and tests to drop false positives and preserve intentional invariants.
 4. **Unvarnished deliverables:** Produces a Markdown audit report, ready-to-file issue specs, and a prioritized Wave 1/2/3 fix plan.
 
@@ -44,6 +44,7 @@ Keep git status clean and write the report to an untracked path.
 | **Module 2: Local LLM & Compilers** | `TensorFold`, `MLX`, `llama.cpp`, `vLLM`, `Ollama`: native kernel dispatch, quant/tag suffixes, context auto-detection, graph passes, `<think>` token starvation, and streaming/slot bugs. | [`SKILL.md`](./SKILL.md) |
 | **Module 3: Agent Harnesses & Guardrails** | Harnesses and proxies: stripped local wire fields (`reasoning_effort`, `thinking`, `chat_template_kwargs`), over-broad secret scrubbers, quote-blind command guards, and cloud-tuned recall floors. | [`SKILL.md`](./SKILL.md) |
 | **Module 4: CI, Testing & Structural Health** | Masked exits, weakened gates, panic hotspots, dependency cycles, lockfile bloat, and optional [QPASS](https://github.com/grantoverton/qpass-audit) discovery + local/CI Pareto gating. | [`SKILL.md`](./SKILL.md) |
+| **Module 5: Agent Traces & Inoculation** | Training data for SFT, OPD/MOPD, and agentic RL: read-only multi-harness log harvesting, fail-closed secret/PII scrubbing, two-tier Track 0 + Modules 1-4 diff-delta quarantine, Top-K cross-family "Proper Fix" counter-examples, and cataloged Zstd Parquet storage. | [`SKILL.md`](./SKILL.md) |
 
 ## Classification & Deliverables
 
