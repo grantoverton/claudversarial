@@ -88,7 +88,7 @@ Full evidence rules, shell commands, domain checklists, and the Markdown report 
 
 ## Companion Tool: QPASSS
 
-Pair this skill with **[grantoverton/qpasss](https://github.com/grantoverton/qpasss)** (`v0.3.0+`) to turn audit findings into automated local checks: a 2-second pre-push diff scanner (`qpass check`) and a 6-axis Pareto gate (`Quality`, `Performance`, `Anti-fragility`, `Speed`, `Size`, plus non-tradable `Security`).
+Pair this skill with **[grantoverton/qpasss](https://github.com/grantoverton/qpasss)** (`v0.3.0+`) to turn audit findings into automated local checks: a 2-second pre-push diff scanner (`qpass check`) and a 6-axis Pareto gate (`Quality`, `Performance`, `Anti-fragility`, `Speed`, `Size`, and `Security`).
 
 ## Repository Layout
 
