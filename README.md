@@ -1,6 +1,6 @@
 # Claudversarial
 
-[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
 Claudversarial is a read-only code audit skill that catches hidden sabotage, silent capability caps, fake-success handlers, weakened tests, and shortcuts left behind by **any current or future Claude model** — especially **Opus-class** (`Opus 5.6`, `Opus 5.5`, and future Opus releases) and **Fable/Mythos-class** (`Fable 5.2`, `Fable 5.1`, `Mythos 5.2`, and future Fable/Mythos releases), plus **Sonnet** (`Sonnet 5.6+`) and **Haiku** (`Haiku 5.5+`). It also works on **any other AI model or mixed-authorship repository** using git churn and diff fallback.
 
@@ -94,7 +94,7 @@ Pair this skill with **[grantoverton/qpasss](https://github.com/grantoverton/qpa
 
 ```text
 claudversarial/
-├── LICENSE     # MITNC-1.1 license (source-available)
+├── LICENSE     # MIT license
 ├── README.md   # Plain-English overview, quickstart, and example output
 └── SKILL.md    # Self-contained audit skill, checklists, and report template
 ```
@@ -111,4 +111,4 @@ Issues and pull requests adding concrete, non-duplicative audit checks or portab
 
 ## License
 
-Licensed under **[MITNC-1.1](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)** (`MIT + No Capture License`, `LicenseRef-MITNC-1.1`). Copyright (c) 2026 Grant. See [`LICENSE`](./LICENSE). Free for individuals, startups, teams, and commercial use; reserves all rights (including text and data mining) against AI labs that train on public work while restricting public research or VIP-gating frontier capabilities. Not OSI-certified open source.
+MIT License. Copyright (c) 2026 Grant. See [`LICENSE`](./LICENSE).

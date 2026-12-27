@@ -12,7 +12,7 @@ description: >-
   attribution triage, scoped branch/PR/silo diff mode, Track 0 universal
   audit, and optional Metal/CUDA, local LLM/compiler, agent harness, CI/QPASSS,
   and training-trace inoculation modules.
-license: LicenseRef-MITNC-1.1
+license: MIT
 ---
 
 # Claudversarial
